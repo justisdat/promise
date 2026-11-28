@@ -1,0 +1,2162 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROMISE. — DROP 04: NO MERCY | Dark Hype Streetwear</title>
+
+  <!-- Google Fonts: Syne (Display), Space Grotesk (UI), JetBrains Mono (Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            matte: '#0D0D0D',
+            surface: '#1A1A1A',
+            offwhite: '#F4F4F0',
+            muted: '#8E8E93',
+            crimson: '#FF3B30',
+            burnt: '#FF5500',
+          },
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            sans: ['Space Grotesk', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* Base Reset & Palette Enforcement */
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      background-color: #0D0D0D;
+      color: #F4F4F0;
+      font-family: 'Space Grotesk', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Crisp Custom Dark Scrollbar (#FF3B30 hover) */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0D0D0D;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(142, 142, 147, 0.35);
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #FF3B30;
+    }
+
+    /* Subtle Industrial Film Grain Overlay */
+    .noise-overlay {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 60;
+      opacity: 0.035;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    }
+
+    /* Fine Brutalist Grid Hairline Utility */
+    .hairline {
+      border-color: rgba(142, 142, 147, 0.22);
+    }
+
+    /* Infinite Marquee Animation */
+    @keyframes marqueeScroll {
+      0% {
+        transform: translateX(0%);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 30s linear infinite;
+    }
+
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    /* Toast Entrance Animation */
+    @keyframes toastSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .toast-enter {
+      animation: toastSlideIn 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Modal Pop Animation */
+    @keyframes modalPop {
+      from {
+        opacity: 0;
+        transform: scale(0.97) translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+    .modal-pop {
+      animation: modalPop 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Hide scrollbar for horizontal filter strip on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-matte text-offwhite antialiased selection:bg-crimson selection:text-offwhite">
+  <!-- Industrial Film Grain Texture -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       1. TOP ANNOUNCEMENT MARQUEE BAR
+  ========================================================== -->
+  <div class="marquee-wrapper relative z-50 overflow-hidden bg-surface text-offwhite border-b hairline py-2.5">
+    <div class="marquee-track font-mono text-[11px] sm:text-xs font-semibold tracking-widest uppercase">
+      <div class="flex items-center gap-6 pr-6">
+        <span>MIỄN PHÍ VẬN CHUYỂN ĐƠN TỪ 1.500.000₫</span>
+        <span class="text-crimson font-bold">•</span>
+        <span>NHẬP MÃ <strong class="text-crimson">PROMISE10</strong> GIẢM 10%</span>
+        <span class="text-crimson font-bold">•</span>
+        <span>DROP 04: NO MERCY ĐÃ MỞ BÁN</span>
+        <span class="text-crimson font-bold">•</span>
+        <span>SẢN XUẤT GIỚI HẠN — KHÔNG RESTOCK</span>
+        <span class="text-crimson font-bold">•</span>
+      </div>
+      <div class="flex items-center gap-6 pr-6" aria-hidden="true">
+        <span>MIỄN PHÍ VẬN CHUYỂN ĐƠN TỪ 1.500.000₫</span>
+        <span class="text-crimson font-bold">•</span>
+        <span>NHẬP MÃ <strong class="text-crimson">PROMISE10</strong> GIẢM 10%</span>
+        <span class="text-crimson font-bold">•</span>
+        <span>DROP 04: NO MERCY ĐÃ MỞ BÁN</span>
+        <span class="text-crimson font-bold">•</span>
+        <span>SẢN XUẤT GIỚI HẠN — KHÔNG RESTOCK</span>
+        <span class="text-crimson font-bold">•</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       2. STICKY GLASSMORPHIC DARK NAVBAR
+  ========================================================== -->
+  <header id="main-header" class="sticky top-0 z-40 bg-matte/90 backdrop-blur-md border-b hairline">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <!-- Left: Mobile Hamburger + Desktop Navigation -->
+      <div class="flex items-center gap-4 lg:gap-8 flex-1">
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="lg:hidden p-2 -ml-2 text-offwhite hover:text-crimson transition-colors rounded"
+          aria-label="Mở menu điều hướng"
+        >
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+
+        <nav class="hidden lg:flex items-center gap-7 font-mono text-xs tracking-widest uppercase">
+          <a href="#shop" class="text-offwhite hover:text-crimson transition-colors">SHOP</a>
+          <a href="#hero" class="text-muted hover:text-offwhite transition-colors flex items-center gap-1.5">
+            <span>DROP 04</span>
+            <span class="px-1.5 py-0.5 bg-crimson text-offwhite text-[9px] font-bold rounded">NEW</span>
+          </a>
+          <a href="#lookbook" class="text-muted hover:text-offwhite transition-colors">LOOKBOOK</a>
+          <button
+            id="nav-sizeguide-btn"
+            type="button"
+            class="text-muted hover:text-offwhite transition-colors uppercase tracking-widest"
+          >
+            BẢNG SIZE
+          </button>
+        </nav>
+      </div>
+
+      <!-- Center: PROMISE. Brand Wordmark (White + Single #FF3B30 Dot) -->
+      <a
+        href="#hero"
+        class="font-display font-extrabold text-2xl sm:text-3xl tracking-[0.22em] text-offwhite hover:opacity-90 transition-opacity select-none text-center inline-flex items-baseline"
+      >
+        <span>PROMISE</span><span class="text-crimson tracking-normal">.</span>
+      </a>
+
+      <!-- Right: Live Search Toggle + Cart Button -->
+      <div class="flex items-center justify-end gap-2 sm:gap-3 flex-1">
+        <button
+          id="search-toggle-btn"
+          type="button"
+          class="p-2.5 text-offwhite hover:text-crimson hover:bg-surface border border-transparent hover:border-muted/30 rounded transition-all flex items-center gap-2"
+          aria-label="Tìm kiếm sản phẩm"
+        >
+          <i data-lucide="search" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+          <span class="hidden md:inline font-mono text-xs uppercase tracking-wider text-muted">TÌM KIẾM</span>
+        </button>
+
+        <button
+          id="cart-open-btn"
+          type="button"
+          class="relative px-3 sm:px-4 py-2.5 bg-surface hover:bg-surface/80 border hairline hover:border-crimson/60 rounded text-offwhite transition-all flex items-center gap-2.5 group"
+          aria-label="Mở giỏ hàng"
+        >
+          <i data-lucide="shopping-bag" class="w-4 h-4 sm:w-5 sm:h-5 group-hover:text-crimson transition-colors"></i>
+          <span class="hidden sm:inline font-mono text-xs uppercase tracking-wider">GIỎ HÀNG</span>
+          <span
+            id="header-cart-badge"
+            class="min-w-[20px] h-5 px-1.5 rounded bg-crimson text-offwhite font-mono text-[11px] font-bold flex items-center justify-center"
+          >
+            0
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Live Search Bar -->
+    <div
+      id="search-bar-panel"
+      class="hidden border-t hairline bg-surface/95 backdrop-blur-md px-4 sm:px-6 lg:px-10 py-3.5"
+    >
+      <div class="max-w-[1440px] mx-auto flex items-center gap-3">
+        <i data-lucide="search" class="w-4 h-4 text-crimson shrink-0"></i>
+        <input
+          id="live-search-input"
+          type="text"
+          placeholder="Tìm theo tên sản phẩm, chất liệu (hoodie, tee, cargo, track jacket, bag)..."
+          class="w-full bg-transparent text-sm sm:text-base text-offwhite placeholder:text-muted focus:outline-none font-sans"
+        />
+        <button
+          id="clear-search-btn"
+          type="button"
+          class="hidden text-xs font-mono uppercase text-muted hover:text-crimson px-2 py-1"
+        >
+          XÓA
+        </button>
+        <button
+          id="close-search-btn"
+          type="button"
+          class="p-1.5 text-muted hover:text-offwhite rounded"
+          aria-label="Đóng thanh tìm kiếm"
+        >
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Over Navigation Drawer -->
+  <div id="mobile-drawer-overlay" class="fixed inset-0 z-50 hidden">
+    <div id="mobile-drawer-backdrop" class="absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+    <aside class="relative w-[82%] max-w-xs h-full bg-matte border-r hairline p-6 flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between pb-6 border-b hairline">
+          <span class="font-display font-extrabold text-xl tracking-[0.2em]">PROMISE<span class="text-crimson">.</span></span>
+          <button id="mobile-menu-close" type="button" class="p-2 text-muted hover:text-offwhite rounded" aria-label="Đóng menu">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+        <nav class="mt-8 flex flex-col gap-2">
+          <a href="#shop" class="mobile-nav-link py-3 px-3 rounded hover:bg-surface font-display font-bold text-xl tracking-wider uppercase flex items-center justify-between">
+            <span>SHOP</span>
+            <span class="font-mono text-xs text-crimson">01</span>
+          </a>
+          <a href="#hero" class="mobile-nav-link py-3 px-3 rounded hover:bg-surface font-display font-bold text-xl tracking-wider uppercase flex items-center justify-between">
+            <span>DROP 04</span>
+            <span class="px-1.5 py-0.5 bg-crimson text-offwhite font-mono text-[10px] font-bold rounded">NEW</span>
+          </a>
+          <a href="#lookbook" class="mobile-nav-link py-3 px-3 rounded hover:bg-surface font-display font-bold text-xl tracking-wider uppercase flex items-center justify-between">
+            <span>LOOKBOOK</span>
+            <span class="font-mono text-xs text-muted">03</span>
+          </a>
+          <button
+            id="mobile-sizeguide-btn"
+            type="button"
+            class="py-3 px-3 rounded hover:bg-surface font-display font-bold text-xl tracking-wider uppercase flex items-center justify-between text-left w-full"
+          >
+            <span>BẢNG SIZE</span>
+            <span class="font-mono text-xs text-muted">04</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="pt-6 border-t hairline font-mono text-xs text-muted space-y-2">
+        <p class="text-crimson font-bold">FLAGSHIP HANOI</p>
+        <p>42 Hàng Bông, Hoàn Kiếm, Hà Nội</p>
+        <p>10:00 — 22:00 // MỖI NGÀY</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- =========================================================
+       3. BOLD BRUTALIST HERO SECTION
+  ========================================================== -->
+  <section id="hero" class="relative min-h-[88vh] flex items-end border-b hairline overflow-hidden">
+    <!-- Background Editorial Streetwear Image with Gradient Fallback -->
+    <div
+      class="absolute inset-0 z-0"
+      style="background: radial-gradient(circle at 70% 30%, #261414 0%, #0D0D0D 70%);"
+    >
+      <img
+        src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&w=1920&q=85"
+        onerror="this.style.display='none';"
+        alt="PROMISE Drop 04 No Mercy Editorial"
+        class="w-full h-full object-cover object-center brightness-[0.38] contrast-125 grayscale-[25%] scale-105"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-matte via-matte/60 to-matte/30"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-matte/90 via-transparent to-matte/45"></div>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 pt-24 pb-12 sm:pb-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+        <!-- Left: Oversized Stacked Display Typography -->
+        <div class="lg:col-span-8 space-y-5">
+          <div class="inline-flex items-center gap-2.5 px-3 py-1.5 bg-surface/90 border hairline rounded font-mono text-[11px] sm:text-xs uppercase tracking-widest">
+            <span class="w-2 h-2 rounded-full bg-crimson animate-pulse"></span>
+            <span class="text-offwhite">DROP 04: NO MERCY</span>
+            <span class="text-muted/40">|</span>
+            <span class="text-burnt font-bold">LIMITED 300 PCS</span>
+          </div>
+
+          <h1 class="font-display font-extrabold uppercase leading-[0.88] tracking-tight text-5xl sm:text-7xl lg:text-[96px] text-offwhite">
+            PROMISE<span class="text-crimson">.</span><br />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-offwhite via-offwhite to-muted">NO MERCY</span>
+          </h1>
+
+          <p class="max-w-xl text-muted text-sm sm:text-base lg:text-lg leading-relaxed">
+            Bộ sưu tập Thu-Đông <strong class="text-offwhite font-medium">DROP 04</strong> — Khẳng định bản sắc Dark Hype với chất liệu Cotton 320GSM, nỉ Heavyweight 480GSM và kỹ thuật wash thủ công. Số lượng giới hạn, không mở bán lại.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center gap-3 sm:gap-4">
+            <a
+              href="#shop"
+              class="px-7 py-4 bg-crimson hover:bg-burnt text-offwhite font-mono font-bold text-xs sm:text-sm uppercase tracking-widest rounded transition-all flex items-center gap-2.5 shadow-lg shadow-crimson/20"
+            >
+              <span>MUA DROP 04 NGAY</span>
+              <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+            </a>
+            <a
+              href="#lookbook"
+              class="px-7 py-4 bg-surface/80 hover:bg-surface text-offwhite border hairline hover:border-offwhite font-mono font-semibold text-xs sm:text-sm uppercase tracking-widest rounded transition-all"
+            >
+              XEM LOOKBOOK 04
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Live Capsule Drop Countdown Box -->
+        <div class="lg:col-span-4">
+          <div class="bg-surface/95 backdrop-blur-md border hairline rounded-lg p-5 sm:p-6">
+            <div class="flex items-center justify-between border-b hairline pb-3 mb-4">
+              <span class="font-mono text-[11px] uppercase tracking-widest text-muted">NEXT DROP // CAPSULE 05</span>
+              <span class="font-mono text-[10px] uppercase text-crimson px-2 py-0.5 bg-crimson/15 border border-crimson/40 rounded font-bold">COUNTDOWN</span>
+            </div>
+
+            <div class="grid grid-cols-4 gap-2 text-center font-mono">
+              <div class="bg-matte border hairline rounded p-2.5">
+                <div id="cd-days" class="text-xl sm:text-2xl font-bold text-offwhite">04</div>
+                <div class="text-[10px] text-muted uppercase mt-1">NGÀY</div>
+              </div>
+              <div class="bg-matte border hairline rounded p-2.5">
+                <div id="cd-hours" class="text-xl sm:text-2xl font-bold text-offwhite">12</div>
+                <div class="text-[10px] text-muted uppercase mt-1">GIỜ</div>
+              </div>
+              <div class="bg-matte border hairline rounded p-2.5">
+                <div id="cd-mins" class="text-xl sm:text-2xl font-bold text-offwhite">45</div>
+                <div class="text-[10px] text-muted uppercase mt-1">PHÚT</div>
+              </div>
+              <div class="bg-matte border hairline rounded p-2.5">
+                <div id="cd-secs" class="text-xl sm:text-2xl font-bold text-crimson">00</div>
+                <div class="text-[10px] text-muted uppercase mt-1">GIÂY</div>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t hairline flex items-center justify-between text-[11px] font-mono text-muted">
+              <span>HANOI FLAGSHIP DROP</span>
+              <span class="text-offwhite">320–480 GSM SPEC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. INTERACTIVE PRODUCT CATALOG
+  ========================================================== -->
+  <section id="shop" class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-16 sm:py-24">
+    <!-- Section Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b hairline">
+      <div>
+        <p class="font-mono text-xs uppercase tracking-[0.2em] text-crimson mb-2 font-bold">// DROP 04 CATALOG</p>
+        <h2 class="font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight">SẢN PHẨM MỚI NHẤT</h2>
+      </div>
+      <div class="font-mono text-xs text-muted">
+        HIỂN THỊ <span id="product-count" class="text-offwhite font-bold">8</span> / 8 THIẾT KẾ
+      </div>
+    </div>
+
+    <!-- Filter Pills & Sort Controls -->
+    <div class="py-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b hairline">
+      <!-- Category Filter Pills -->
+      <div id="category-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 lg:pb-0">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Active Search Tag + Sort Dropdown -->
+      <div class="flex items-center justify-between sm:justify-end gap-3 shrink-0">
+        <div id="active-search-tag" class="hidden items-center gap-2 px-3 py-1.5 bg-surface border border-crimson/50 rounded font-mono text-xs text-crimson">
+          <span>Lọc: "<span id="active-search-text"></span>"</span>
+          <button id="reset-search-pill" type="button" class="hover:text-offwhite" aria-label="Xóa từ khóa">
+            <i data-lucide="x" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <label for="sort-select" class="font-mono text-xs uppercase text-muted hidden sm:inline">SẮP XẾP:</label>
+          <select
+            id="sort-select"
+            class="bg-surface border hairline text-offwhite font-mono text-xs uppercase px-3.5 py-2.5 rounded focus:outline-none focus:border-crimson cursor-pointer"
+          >
+            <option value="featured">Mặc định</option>
+            <option value="price-asc">Giá thấp đến cao</option>
+            <option value="price-desc">Giá cao đến thấp</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="product-grid" class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+      <!-- Rendered dynamically by JS -->
+    </div>
+
+    <!-- Empty Catalog State -->
+    <div id="empty-catalog" class="hidden py-20 text-center border hairline rounded-lg bg-surface/60 mt-8">
+      <i data-lucide="package-x" class="w-10 h-10 text-muted mx-auto mb-3"></i>
+      <p class="font-display font-bold text-xl uppercase mb-2">Không tìm thấy sản phẩm phù hợp</p>
+      <p class="text-muted text-sm mb-6">Thử đổi danh mục hoặc xóa từ khóa tìm kiếm của bạn.</p>
+      <button
+        id="reset-all-filters"
+        type="button"
+        class="px-6 py-3 bg-crimson hover:bg-burnt text-offwhite font-mono font-bold text-xs uppercase tracking-widest rounded transition-colors"
+      >
+        XEM TẤT CẢ SẢN PHẨM
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. BRAND MANIFESTO & ASYMMETRIC LOOKBOOK
+  ========================================================== -->
+  <section id="manifesto" class="border-y hairline bg-surface/50">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-16 sm:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-4 font-mono text-xs uppercase tracking-widest text-crimson font-bold">
+          // PROMISE. MANIFESTO — HANOI
+        </div>
+        <div class="lg:col-span-8 space-y-8">
+          <h2 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl uppercase leading-[1.05] tracking-tight">
+            KHÔNG LỜI HỨA SUÔNG. CHỈ CÓ <span class="text-crimson">CHẤT VẢI NẶNG</span> VÀ FORM DÁNG CHUẨN.
+          </h2>
+          <p class="text-muted text-base sm:text-lg leading-relaxed max-w-2xl">
+            Khởi nguồn từ đường phố Hà Nội, PROMISE® từ chối thời trang nhanh. Từng thiết kế được phát triển từ định lượng vải dày dặn, đường may kỹ thuật sắc nét và phom boxy oversized chuẩn xác để giữ dáng bền bỉ theo thời gian.
+          </p>
+
+          <!-- 3 Technical Spec Pillars -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+            <div class="p-5 bg-matte border hairline rounded-lg">
+              <div class="font-mono text-2xl font-bold text-crimson mb-1">320–480 GSM</div>
+              <div class="font-mono text-[11px] uppercase text-muted tracking-wider">VẢI DỆT RIÊNG ĐỘC QUYỀN</div>
+            </div>
+            <div class="p-5 bg-matte border hairline rounded-lg">
+              <div class="font-mono text-2xl font-bold text-offwhite mb-1">0% RESTOCK</div>
+              <div class="font-mono text-[11px] uppercase text-muted tracking-wider">ĐÁNH SỐ GIỚI HẠN TỪNG DROP</div>
+            </div>
+            <div class="p-5 bg-matte border hairline rounded-lg">
+              <div class="font-mono text-2xl font-bold text-offwhite mb-1">BOXY CUT</div>
+              <div class="font-mono text-[11px] uppercase text-muted tracking-wider">TỐI ƯU VÓC DÁNG NGƯỜI VIỆT</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Asymmetric Brutalist Lookbook Grid -->
+  <section id="lookbook" class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-16 sm:py-24">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <div>
+        <p class="font-mono text-xs uppercase tracking-[0.2em] text-crimson mb-2 font-bold">// EDITORIAL CAMPAIGN</p>
+        <h2 class="font-display font-extrabold text-3xl sm:text-5xl uppercase tracking-tight">ARCHIVE // LOOKBOOK 04</h2>
+      </div>
+      <span class="font-mono text-xs text-muted uppercase">HANOI INDUSTRIAL DISTRICT // 35MM FILM</span>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-5">
+      <!-- Look 01: Featured Large Editorial -->
+      <div
+        class="md:col-span-7 relative group overflow-hidden rounded-lg border hairline bg-surface min-h-[420px] sm:min-h-[540px]"
+        style="background: linear-gradient(135deg, #241515 0%, #1A1A1A 100%);"
+      >
+        <img
+          src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1200&q=80"
+          onerror="this.style.display='none';"
+          alt="PROMISE Lookbook 01"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 brightness-90"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-matte/95 via-matte/20 to-transparent"></div>
+        <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4">
+          <div>
+            <span class="font-mono text-[11px] text-crimson font-bold uppercase tracking-widest">LOOK 01 // NO MERCY</span>
+            <h3 class="font-display font-bold text-xl sm:text-2xl uppercase mt-1">CONCRETE NIGHT SHIFT</h3>
+            <p class="text-xs text-muted mt-1 hidden sm:block">Oversized Boxy Hoodie + Tactical Cargo Pants</p>
+          </div>
+          <a
+            href="#shop"
+            class="px-4 py-2.5 bg-crimson hover:bg-burnt text-offwhite rounded font-mono text-[11px] font-bold uppercase tracking-wider transition-colors shrink-0"
+          >
+            MUA SET NÀY
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column Stacked Asymmetric Looks -->
+      <div class="md:col-span-5 grid grid-cols-1 gap-4 sm:gap-5">
+        <div
+          class="relative group overflow-hidden rounded-lg border hairline bg-surface h-[260px]"
+          style="background: linear-gradient(135deg, #211818 0%, #1A1A1A 100%);"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80"
+            onerror="this.style.display='none';"
+            alt="PROMISE Lookbook 02"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 brightness-90"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-matte/90 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between">
+            <div>
+              <span class="font-mono text-[11px] text-crimson font-bold uppercase">LOOK 02</span>
+              <h3 class="font-display font-bold text-lg uppercase">DISTRESSED ZIP ARCHIVE</h3>
+            </div>
+            <a href="#shop" class="font-mono text-[11px] text-offwhite hover:text-crimson uppercase underline">SHOP →</a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4 sm:gap-5">
+          <div
+            class="relative group overflow-hidden rounded-lg border hairline bg-surface h-[260px]"
+            style="background: linear-gradient(135deg, #1E1616 0%, #141414 100%);"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80"
+              onerror="this.style.display='none';"
+              alt="PROMISE Lookbook 03"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 brightness-90"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-matte/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <span class="font-mono text-[10px] text-crimson font-bold uppercase">LOOK 03</span>
+              <p class="font-display font-bold text-sm uppercase">HEAVY FLEECE</p>
+            </div>
+          </div>
+
+          <div
+            class="relative group overflow-hidden rounded-lg border hairline bg-surface h-[260px]"
+            style="background: linear-gradient(135deg, #241914 0%, #141414 100%);"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=80"
+              onerror="this.style.display='none';"
+              alt="PROMISE Lookbook 04"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 brightness-90"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-matte/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <span class="font-mono text-[10px] text-burnt font-bold uppercase">LOOK 04</span>
+              <p class="font-display font-bold text-sm uppercase">VINTAGE TRACK</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. CLEAN BRUTALIST FOOTER & NEWSLETTER
+  ========================================================== -->
+  <footer class="border-t hairline bg-surface/40">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-14 sm:py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b hairline">
+        <!-- Brand & Newsletter -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="font-display font-extrabold text-3xl tracking-[0.22em]">
+            PROMISE<span class="text-crimson tracking-normal">.</span>
+          </div>
+          <p class="text-muted text-sm max-w-md leading-relaxed">
+            Đăng ký nhận thông báo sớm 30 phút trước giờ mở bán mỗi Drop và nhận mã ưu đãi độc quyền dành riêng cho thành viên PROMISE® Archive.
+          </p>
+
+          <form id="newsletter-form" class="flex flex-col sm:flex-row gap-2.5 max-w-md" novalidate>
+            <input
+              id="newsletter-email"
+              type="email"
+              placeholder="Nhập email của bạn..."
+              required
+              class="flex-1 bg-matte border hairline focus:border-crimson rounded px-4 py-3 text-sm text-offwhite placeholder:text-muted focus:outline-none font-mono"
+            />
+            <button
+              type="submit"
+              class="px-5 py-3 bg-crimson hover:bg-burnt text-offwhite font-mono font-bold text-xs uppercase tracking-widest rounded transition-colors shrink-0"
+            >
+              ĐĂNG KÝ DROP
+            </button>
+          </form>
+        </div>
+
+        <!-- Shop Links -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="font-mono text-xs uppercase tracking-widest text-offwhite font-bold">DANH MỤC</h4>
+          <ul class="space-y-2.5 text-sm text-muted">
+            <li><a href="#shop" class="hover:text-crimson transition-colors">Áo Hoodie / Jacket</a></li>
+            <li><a href="#shop" class="hover:text-crimson transition-colors">Áo Thun Heavyweight</a></li>
+            <li><a href="#shop" class="hover:text-crimson transition-colors">Quần Cargo &amp; Sweatpants</a></li>
+            <li><a href="#shop" class="hover:text-crimson transition-colors">Phụ Kiện Streetwear</a></li>
+          </ul>
+        </div>
+
+        <!-- Support Links -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="font-mono text-xs uppercase tracking-widest text-offwhite font-bold">HỖ TRỢ</h4>
+          <ul class="space-y-2.5 text-sm text-muted">
+            <li>
+              <button id="footer-sizeguide-btn" type="button" class="hover:text-crimson transition-colors">
+                Bảng size chuẩn (VN)
+              </button>
+            </li>
+            <li><a href="#shop" class="hover:text-crimson transition-colors">Chính sách đổi trả (7 ngày)</a></li>
+            <li><a href="#shop" class="hover:text-crimson transition-colors">Vận chuyển toàn quốc</a></li>
+            <li><a href="#manifesto" class="hover:text-crimson transition-colors">Về PROMISE®</a></li>
+          </ul>
+        </div>
+
+        <!-- Hanoi Flagship Store -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-mono text-xs uppercase tracking-widest text-crimson font-bold">HANOI FLAGSHIP STUDIO</h4>
+          <div class="text-sm text-muted space-y-2 font-mono">
+            <p class="text-offwhite">42 Hàng Bông, Quận Hoàn Kiếm, Hà Nội</p>
+            <p>Mở cửa: 10:00 — 22:00 (Thứ 2 — CN)</p>
+            <p>Hotline: 024 8888 2604</p>
+            <p>Email: studio@promise.vn</p>
+          </div>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="#hero" aria-label="Instagram" class="p-2.5 bg-matte border hairline hover:border-crimson hover:text-crimson rounded transition-colors">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="#hero" aria-label="Facebook" class="p-2.5 bg-matte border hairline hover:border-crimson hover:text-crimson rounded transition-colors">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <a href="#hero" aria-label="YouTube" class="p-2.5 bg-matte border hairline hover:border-crimson hover:text-crimson rounded transition-colors">
+              <i data-lucide="youtube" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-muted">
+        <p>© 2026 PROMISE® STUDIOS — HANOI, VIETNAM. ALL RIGHTS RESERVED.</p>
+        <p class="text-[11px]">DARK HYPE EDITION // CODE: <span class="text-crimson font-bold">PROMISE10</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       7. STANDALONE SIZE GUIDE MODAL (TRIGGERED FROM NAVBAR)
+  ========================================================== -->
+  <div id="sizeguide-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="sizeguide-backdrop" class="absolute inset-0 bg-black/85 backdrop-blur-sm"></div>
+    <div class="modal-pop relative w-full max-w-lg bg-surface border hairline rounded-lg shadow-2xl p-6 sm:p-7">
+      <button
+        id="sizeguide-close"
+        type="button"
+        class="absolute top-4 right-4 p-2 text-muted hover:text-offwhite rounded"
+        aria-label="Đóng bảng size"
+      >
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="mb-5 pb-3 border-b hairline">
+        <span class="font-mono text-xs text-crimson font-bold uppercase tracking-widest">// FIT SPECIFICATION</span>
+        <h3 class="font-display font-extrabold text-2xl uppercase mt-1">BẢNG SIZE CHUẨN (VN)</h3>
+      </div>
+
+      <p class="text-muted text-xs font-mono mb-4">
+        Tất cả thiết kế PROMISE® sử dụng phom Boxy Oversized. Nếu bạn thích mặc vừa người hơn, hãy lùi 1 size.
+      </p>
+
+      <div class="overflow-x-auto bg-matte border hairline rounded p-3 font-mono text-xs">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b hairline text-muted">
+              <th class="py-2 pr-3">SIZE</th>
+              <th class="py-2 pr-3">CHIỀU CAO</th>
+              <th class="py-2 pr-3">CÂN NẶNG</th>
+              <th class="py-2">DÀI ÁO (CM)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-muted/15 text-offwhite">
+            <tr><td class="py-2.5 font-bold text-crimson">S</td><td>1m58 – 1m67</td><td>50 – 60 kg</td><td>68</td></tr>
+            <tr><td class="py-2.5 font-bold text-crimson">M</td><td>1m68 – 1m74</td><td>60 – 70 kg</td><td>71</td></tr>
+            <tr><td class="py-2.5 font-bold text-crimson">L</td><td>1m75 – 1m80</td><td>70 – 82 kg</td><td>74</td></tr>
+            <tr><td class="py-2.5 font-bold text-crimson">XL</td><td>1m80 – 1m88</td><td>82 – 95 kg</td><td>77</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       8. PRODUCT QUICK-VIEW MODAL (WITH TABS: DETAILS / SIZE GUIDE)
+  ========================================================== -->
+  <div id="quickview-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="quickview-backdrop" class="absolute inset-0 bg-black/85 backdrop-blur-sm"></div>
+
+    <div class="modal-pop relative w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-surface border hairline rounded-lg shadow-2xl grid grid-cols-1 md:grid-cols-2">
+      <!-- Close Button -->
+      <button
+        id="quickview-close"
+        type="button"
+        class="absolute top-3 right-3 z-10 p-2 bg-matte/85 hover:bg-crimson text-offwhite border hairline rounded transition-colors"
+        aria-label="Đóng xem nhanh"
+      >
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <!-- Left: Product Photo -->
+      <div
+        class="relative bg-matte min-h-[300px] md:min-h-[540px] border-b md:border-b-0 md:border-r hairline"
+        style="background: linear-gradient(145deg, #241515 0%, #0D0D0D 100%);"
+      >
+        <img id="qv-img" src="" alt="" class="w-full h-full object-cover" />
+        <span id="qv-badge" class="absolute top-4 left-4 px-2.5 py-1 font-mono text-[11px] font-bold uppercase rounded"></span>
+      </div>
+
+      <!-- Right: Product Info & Tabs -->
+      <div class="p-6 sm:p-8 flex flex-col justify-between gap-6">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between font-mono text-xs text-muted">
+            <span id="qv-sku">SKU: PRM-001</span>
+            <span id="qv-category" class="text-crimson font-bold uppercase">ÁO HOODIE</span>
+          </div>
+
+          <h3 id="qv-name" class="font-display font-extrabold text-2xl sm:text-3xl uppercase leading-tight"></h3>
+
+          <div id="qv-price" class="font-mono text-2xl font-bold text-crimson"></div>
+
+          <!-- Quick View Tabs: Chi tiết / Bảng Size -->
+          <div class="flex border-b hairline font-mono text-xs uppercase">
+            <button
+              id="qv-tab-details"
+              type="button"
+              class="px-4 py-2.5 border-b-2 border-crimson text-offwhite font-bold transition-colors"
+            >
+              CHI TIẾT SẢN PHẨM
+            </button>
+            <button
+              id="qv-tab-size"
+              type="button"
+              class="px-4 py-2.5 border-b-2 border-transparent text-muted hover:text-offwhite transition-colors"
+            >
+              BẢNG SIZE (VN)
+            </button>
+          </div>
+
+          <!-- Tab Panel 1: Product Details -->
+          <div id="qv-panel-details" class="space-y-4">
+            <p id="qv-desc" class="text-muted text-sm leading-relaxed"></p>
+
+            <div class="p-3.5 bg-matte border hairline rounded font-mono text-xs space-y-1.5">
+              <div class="flex justify-between gap-2">
+                <span class="text-muted">CHẤT LIỆU:</span>
+                <span id="qv-fabric" class="text-offwhite text-right"></span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span class="text-muted">FORM DÁNG:</span>
+                <span id="qv-fit" class="text-offwhite text-right"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab Panel 2: Built-in Vietnamese Size Guide -->
+          <div id="qv-panel-size" class="hidden">
+            <div class="p-3.5 bg-matte border hairline rounded font-mono text-[11px]">
+              <p class="text-crimson uppercase mb-2 font-bold">HƯỚNG DẪN CHỌN SIZE (CHIỀU CAO / CÂN NẶNG)</p>
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b hairline text-muted">
+                    <th class="py-1.5">SIZE</th>
+                    <th class="py-1.5">CHIỀU CAO</th>
+                    <th class="py-1.5">CÂN NẶNG</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-muted/15 text-offwhite">
+                  <tr><td class="py-2 font-bold text-crimson">S</td><td>1m58 – 1m67</td><td>50 – 60 kg</td></tr>
+                  <tr><td class="py-2 font-bold text-crimson">M</td><td>1m68 – 1m74</td><td>60 – 70 kg</td></tr>
+                  <tr><td class="py-2 font-bold text-crimson">L</td><td>1m75 – 1m80</td><td>70 – 82 kg</td></tr>
+                  <tr><td class="py-2 font-bold text-crimson">XL</td><td>1m80 – 1m88</td><td>82 – 95 kg</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Size Selector -->
+          <div class="space-y-2.5 pt-1">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs uppercase text-muted">CHỌN SIZE: <strong id="qv-selected-size" class="text-offwhite">M</strong></span>
+            </div>
+            <div id="qv-size-buttons" class="grid grid-cols-4 gap-2">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Quantity & Add to Cart -->
+        <div class="flex items-center gap-3 pt-3 border-t hairline">
+          <div class="flex items-center bg-matte border hairline rounded">
+            <button id="qv-qty-minus" type="button" class="px-3.5 py-3.5 hover:text-crimson transition-colors" aria-label="Giảm số lượng">
+              <i data-lucide="minus" class="w-4 h-4"></i>
+            </button>
+            <span id="qv-qty-value" class="w-8 text-center font-mono text-sm font-bold">1</span>
+            <button id="qv-qty-plus" type="button" class="px-3.5 py-3.5 hover:text-crimson transition-colors" aria-label="Tăng số lượng">
+              <i data-lucide="plus" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+          <button
+            id="qv-add-btn"
+            type="button"
+            class="flex-1 py-4 bg-crimson hover:bg-burnt text-offwhite font-mono font-bold text-xs sm:text-sm uppercase tracking-widest rounded transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+          >
+            THÊM VÀO GIỎ HÀNG
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       9. SLIDE-OVER SHOPPING CART DRAWER
+  ========================================================== -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+    <div id="cart-backdrop" class="absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+
+    <aside class="absolute top-0 right-0 w-full max-w-md h-full bg-surface border-l hairline flex flex-col shadow-2xl">
+      <!-- Drawer Header -->
+      <div class="p-5 border-b hairline flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <h3 class="font-display font-extrabold text-xl uppercase tracking-wider">GIỎ HÀNG</h3>
+          <span id="drawer-cart-count" class="px-2 py-0.5 bg-crimson text-offwhite rounded font-mono text-xs font-bold">0</span>
+        </div>
+        <button id="cart-close-btn" type="button" class="p-2 text-muted hover:text-offwhite rounded" aria-label="Đóng giỏ hàng">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Free Shipping Progress Bar (#FF3B30) -->
+      <div class="px-5 py-3.5 bg-matte/75 border-b hairline">
+        <div class="flex items-center justify-between font-mono text-[11px] mb-2">
+          <span id="shipping-status-text" class="text-offwhite">Mua thêm 1.500.000₫ để được MIỄN PHÍ SHIP</span>
+          <span id="shipping-percent" class="text-crimson font-bold">0%</span>
+        </div>
+        <div class="w-full h-1.5 bg-surface rounded-full overflow-hidden border hairline">
+          <div id="shipping-progress-bar" class="h-full bg-crimson transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Cart Items List -->
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-4">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Cart Footer: Promo Code + Totals + Checkout CTA -->
+      <div id="cart-footer" class="p-5 border-t hairline bg-matte/70 space-y-4">
+        <!-- Promo Code Form -->
+        <div>
+          <form id="promo-form" class="flex gap-2">
+            <input
+              id="promo-input"
+              type="text"
+              placeholder="Mã giảm giá (VD: PROMISE10)"
+              class="flex-1 bg-surface border hairline focus:border-crimson rounded px-3 py-2.5 text-xs font-mono uppercase text-offwhite placeholder:text-muted focus:outline-none"
+            />
+            <button
+              type="submit"
+              class="px-4 py-2.5 bg-surface hover:bg-crimson border hairline hover:border-crimson text-offwhite font-mono text-xs font-bold uppercase rounded transition-colors"
+            >
+              ÁP DỤNG
+            </button>
+          </form>
+          <div id="promo-feedback" class="hidden mt-1.5 font-mono text-[11px] flex items-center justify-between"></div>
+        </div>
+
+        <!-- Totals -->
+        <div class="space-y-1.5 font-mono text-xs pt-2 border-t hairline">
+          <div class="flex justify-between text-muted">
+            <span>Tạm tính</span>
+            <span id="cart-subtotal" class="text-offwhite">0₫</span>
+          </div>
+          <div id="cart-discount-row" class="hidden justify-between text-burnt font-bold">
+            <span>Giảm giá (PROMISE10 -10%)</span>
+            <span id="cart-discount">-0₫</span>
+          </div>
+          <div class="flex justify-between text-muted">
+            <span>Phí vận chuyển</span>
+            <span id="cart-shipping" class="text-offwhite">35.000₫</span>
+          </div>
+          <div class="flex justify-between text-base font-bold pt-2 border-t hairline text-offwhite">
+            <span>TỔNG CỘNG</span>
+            <span id="cart-total" class="text-crimson">0₫</span>
+          </div>
+        </div>
+
+        <button
+          id="open-checkout-btn"
+          type="button"
+          class="w-full py-4 bg-crimson hover:bg-burnt text-offwhite font-mono font-bold text-xs sm:text-sm uppercase tracking-widest rounded transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+        >
+          THANH TOÁN NGAY
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- =========================================================
+       10. SIMULATED CHECKOUT & ORDER CONFIRMATION MODAL
+  ========================================================== -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="checkout-backdrop" class="absolute inset-0 bg-black/85 backdrop-blur-sm"></div>
+
+    <div class="modal-pop relative w-full max-w-2xl max-h-[92vh] overflow-y-auto bg-surface border hairline rounded-lg shadow-2xl p-6 sm:p-8">
+      <button
+        id="checkout-close-btn"
+        type="button"
+        class="absolute top-4 right-4 p-2 text-muted hover:text-offwhite rounded"
+        aria-label="Đóng thanh toán"
+      >
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <!-- STEP 1: Checkout Form -->
+      <div id="checkout-form-view">
+        <div class="mb-6 pb-4 border-b hairline">
+          <span class="font-mono text-xs text-crimson font-bold uppercase tracking-widest">// SECURE CHECKOUT</span>
+          <h3 class="font-display font-extrabold text-2xl sm:text-3xl uppercase mt-1">THÔNG TIN ĐẶT HÀNG</h3>
+        </div>
+
+        <form id="checkout-form" class="space-y-5" novalidate>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="co-name" class="block font-mono text-xs uppercase text-muted mb-1.5">Họ và tên *</label>
+              <input
+                id="co-name"
+                type="text"
+                required
+                placeholder="Nguyễn Minh Quân"
+                class="w-full bg-matte border hairline focus:border-crimson rounded px-3.5 py-3 text-sm text-offwhite focus:outline-none"
+              />
+            </div>
+            <div>
+              <label for="co-phone" class="block font-mono text-xs uppercase text-muted mb-1.5">Số điện thoại *</label>
+              <input
+                id="co-phone"
+                type="tel"
+                required
+                placeholder="0912 345 678"
+                class="w-full bg-matte border hairline focus:border-crimson rounded px-3.5 py-3 text-sm text-offwhite font-mono focus:outline-none"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="co-address" class="block font-mono text-xs uppercase text-muted mb-1.5">Địa chỉ nhận hàng *</label>
+            <input
+              id="co-address"
+              type="text"
+              required
+              placeholder="Số nhà, đường, phường/xã, quận/huyện, tỉnh/thành phố"
+              class="w-full bg-matte border hairline focus:border-crimson rounded px-3.5 py-3 text-sm text-offwhite focus:outline-none"
+            />
+          </div>
+
+          <!-- Payment Method Selection -->
+          <div>
+            <span class="block font-mono text-xs uppercase text-muted mb-2">Phương thức thanh toán</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="payment" value="Thanh toán khi nhận hàng (COD)" checked class="peer sr-only" />
+                <div class="p-3.5 bg-matte border hairline peer-checked:border-crimson peer-checked:bg-crimson/10 rounded text-center transition-all">
+                  <div class="font-mono text-xs font-bold text-offwhite">COD</div>
+                  <div class="text-[11px] text-muted mt-0.5">Thanh toán khi nhận hàng</div>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="payment" value="Chuyển khoản ngân hàng (QR)" class="peer sr-only" />
+                <div class="p-3.5 bg-matte border hairline peer-checked:border-crimson peer-checked:bg-crimson/10 rounded text-center transition-all">
+                  <div class="font-mono text-xs font-bold text-offwhite">CHUYỂN KHOẢN QR</div>
+                  <div class="text-[11px] text-muted mt-0.5">VietQR xác nhận tự động</div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Compact Order Summary -->
+          <div class="p-4 bg-matte border hairline rounded space-y-2.5">
+            <div class="font-mono text-xs uppercase text-muted border-b hairline pb-2">TÓM TẮT ĐƠN HÀNG</div>
+            <div id="co-items-summary" class="space-y-1.5 text-xs max-h-32 overflow-y-auto"></div>
+            <div class="pt-2 border-t hairline flex items-center justify-between font-mono text-sm font-bold">
+              <span>TỔNG THANH TOÁN</span>
+              <span id="co-grand-total" class="text-crimson">0₫</span>
+            </div>
+          </div>
+
+          <p id="co-error-msg" class="hidden font-mono text-xs text-crimson"></p>
+
+          <button
+            type="submit"
+            class="w-full py-4 bg-crimson hover:bg-burnt text-offwhite font-mono font-bold text-xs sm:text-sm uppercase tracking-widest rounded transition-colors"
+          >
+            XÁC NHẬN ĐẶT HÀNG
+          </button>
+        </form>
+      </div>
+
+      <!-- STEP 2: Order Confirmation View -->
+      <div id="checkout-success-view" class="hidden text-center py-6 space-y-5">
+        <div class="w-16 h-16 rounded-full bg-crimson/15 border border-crimson text-crimson flex items-center justify-center mx-auto">
+          <i data-lucide="check" class="w-8 h-8"></i>
+        </div>
+
+        <div>
+          <span class="font-mono text-xs text-crimson font-bold uppercase tracking-widest">ORDER CONFIRMED</span>
+          <h3 class="font-display font-extrabold text-2xl sm:text-3xl uppercase mt-1">ĐẶT HÀNG THÀNH CÔNG</h3>
+          <p class="text-muted text-sm mt-2">
+            Cảm ơn bạn đã đặt hàng tại PROMISE®. Đội ngũ Hanoi Studio sẽ liên hệ xác nhận trong vòng 2 giờ.
+          </p>
+        </div>
+
+        <div class="inline-flex items-center gap-3 px-4 py-2.5 bg-matte border hairline rounded font-mono text-sm">
+          <span class="text-muted">MÃ ĐƠN:</span>
+          <strong id="confirm-order-id" class="text-crimson tracking-wider">PRM-00000</strong>
+          <button
+            id="copy-order-id-btn"
+            type="button"
+            class="text-xs px-2.5 py-1 bg-surface hover:bg-crimson text-offwhite border hairline rounded transition-colors"
+          >
+            COPY
+          </button>
+        </div>
+
+        <div id="confirm-details" class="text-left p-4 bg-matte border hairline rounded font-mono text-xs space-y-1.5 text-muted"></div>
+
+        <button
+          id="finish-order-btn"
+          type="button"
+          class="px-8 py-3.5 bg-crimson hover:bg-burnt text-offwhite font-mono font-bold text-xs uppercase tracking-widest rounded transition-colors"
+        >
+          TIẾP TỤC MUA SẮM
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-[70] flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- =========================================================
+       APPLICATION LOGIC (VANILLA JAVASCRIPT)
+  ========================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // ---------------------------------------------------------
+      // 1. PRODUCT CATALOG (8 STREETWEAR ITEMS IN VND)
+      // ---------------------------------------------------------
+      const PRODUCTS = [
+        {
+          id: 'prm-01',
+          sku: 'PRM-HD-480',
+          name: 'Oversized Boxy Hoodie',
+          category: 'Áo Hoodie/Jacket',
+          price: 1350000,
+          badge: 'NEW',
+          soldOut: false,
+          gsm: '480 GSM',
+          fabric: '100% French Terry Heavyweight — 480GSM',
+          fit: 'Boxy Oversized, mũ 2 lớp đứng form không dây',
+          sizes: ['S', 'M', 'L', 'XL'],
+          description:
+            'Mẫu hoodie biểu tượng của Drop 04 với chất nỉ chân cua 480GSM dày dặn, xử lý chống xù và đường may chập đôi vai. Thêu nổi logo PROMISE. tông xuyệt tông trước ngực.',
+          image:
+            'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80',
+          fallbackGradient: 'linear-gradient(135deg, #2B1414 0%, #141414 100%)',
+        },
+        {
+          id: 'prm-02',
+          sku: 'PRM-TEE-320',
+          name: 'Washed Graphic Tee',
+          category: 'Áo Thun',
+          price: 620000,
+          badge: 'NEW',
+          soldOut: false,
+          gsm: '320 GSM',
+          fabric: '100% Cotton Compact Washed — 320GSM',
+          fit: 'Boxy Drop-Shoulder, bo cổ dày 2.8cm',
+          sizes: ['S', 'M', 'L', 'XL'],
+          description:
+            'Áo thun wash bụi xám than thủ công tạo hiệu ứng vintage đường phố. Artwork "NO MERCY" in lụa crackle sắc nét sau lưng, bền màu qua nhiều lần giặt.',
+          image:
+            'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80',
+          fallbackGradient: 'linear-gradient(135deg, #1F1717 0%, #0D0D0D 100%)',
+        },
+        {
+          id: 'prm-03',
+          sku: 'PRM-CRG-04',
+          name: 'Tactical Cargo Pants',
+          category: 'Quần',
+          price: 1290000,
+          badge: 'LIMITED',
+          soldOut: false,
+          gsm: 'RIPSTOP',
+          fabric: 'Nylon Cotton Ripstop trượt nước nhẹ',
+          fit: 'Wide-Leg Baggy, chiết ly gối 3D & dây rút gấu',
+          sizes: ['S', 'M', 'L', 'XL'],
+          description:
+            'Quần túi hộp phong cách utility với 6 túi hộp sức chứa lớn, trang bị khóa kéo kim loại gunmetal và dây rút điều chỉnh độ rộng ống linh hoạt.',
+          image:
+            'https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=80',
+          fallbackGradient: 'linear-gradient(135deg, #221A18 0%, #121212 100%)',
+        },
+        {
+          id: 'prm-04',
+          sku: 'PRM-JKT-09',
+          name: 'Distressed Zip-Up Jacket',
+          category: 'Áo Hoodie/Jacket',
+          price: 2150000,
+          badge: 'LIMITED',
+          soldOut: false,
+          gsm: 'HEAVY CANVAS',
+          fabric: 'Cotton Canvas 14oz wash mài thủ công, lót trần bông',
+          fit: 'Cropped Boxy, khóa kéo 2 chiều YKK kim loại',
+          sizes: ['S', 'M', 'L', 'XL'],
+          description:
+            'Áo khoác khóa kéo xử lý rách gấu và mài cạnh đậm chất brutalist. Mặt sau dập nổi ký hiệu Drop 04 cùng lớp lót chần bông giữ ấm chuẩn mùa đông Hà Nội.',
+          image:
+            'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80',
+          fallbackGradient: 'linear-gradient(135deg, #2D1814 0%, #141414 100%)',
+        },
+        {
+          id: 'prm-05',
+          sku: 'PRM-SWP-460',
+          name: 'Heavyweight Sweatpants',
+          category: 'Quần',
+          price: 980000,
+          badge: 'NEW',
+          soldOut: false,
+          gsm: '460 GSM',
+          fabric: 'Nỉ Cotton Heavy Fleece 460GSM mặt trong cào bông',
+          fit: 'Straight Baggy ống suông rộng, cạp chun dây rút trong',
+          sizes: ['S', 'M', 'L', 'XL'],
+          description:
+            'Quần nỉ ống rộng phom rủ đứng dáng, tạo nếp gãy tự nhiên khi phối cùng sneaker chunky. Chi tiết thêu logo nhỏ màu đỏ #FF3B30 bên túi trái.',
+          image:
+            'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=80',
+          fallbackGradient: 'linear-gradient(135deg, #1C1C1E 0%, #0D0D0D 100%)',
+        },
+        {
+          id: 'prm-06',
+          sku: 'PRM-BAG-01',
+          name: 'Tech Crossbody Bag',
+          category: 'Phụ Kiện',
+          price: 750000,
+          badge: 'LIMITED',
+          soldOut: false,
+          gsm: 'CORDURA 1000D',
+          fabric: 'Vải Cordura 1000D chống thấm, khóa nam châm Fidlock',
+          fit: 'One Size (Vừa iPad 11" & phụ kiện hàng ngày)',
+          sizes: ['S', 'M', 'L', 'XL'],
+          description:
+            'Túi đeo chéo techwear với 3 ngăn khóa chống nước YKK AquaGuard, dây đeo bản lớn có chốt tháo nhanh và tag kim loại khắc laser PROMISE.',
+          image:
+            'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80',
+          fallbackGradient: 'linear-gradient(135deg, #241414 0%, #111111 100%)',
+        },
+        {
+          id: 'prm-07',
+          sku: 'PRM-CAP-02',
+          name: 'Embroidered Cap',
+          category: 'Phụ Kiện',
+          price: 420000,
+          badge: 'NEW',
+          soldOut: false,
+          gsm: 'TWILL 12OZ',
+          fabric: 'Cotton Twill wash phai, khóa gài kim loại phía sau',
+          fit: 'Free Size (Điều chỉnh 55–61cm)',
+          sizes: ['S', 'M', 'L', 'XL'],
+          description:
+            'Mũ lưỡi trai đen nhám wash nhẹ, mặt trước thêu nổi 3D chữ PROMISE kèm chấm đỏ đặc trưng. Lưỡi trai cong chuẩn giữ phom cứng cáp.',
+          image:
+            'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=80',
+          fallbackGradient: 'linear-gradient(135deg, #201515 0%, #0D0D0D 100%)',
+        },
+        {
+          id: 'prm-08',
+          sku: 'PRM-TRK-04',
+          name: 'Vintage Track Jacket',
+          category: 'Áo Hoodie/Jacket',
+          price: 1690000,
+          badge: 'SOLD OUT',
+          soldOut: true,
+          gsm: 'CRINKLE NYLON',
+          fabric: 'Nylon nhăn 2 lớp lót lưới thoáng khí',
+          fit: 'Relaxed Retro Boxy, phối line sọc đỏ-cam tay áo',
+          sizes: ['S', 'M', 'L', 'XL'],
+          description:
+            'Áo khoác gió phong cách 90s Track phối đường piping sắc nét dọc cánh tay. Phiên bản đánh số giới hạn 100 chiếc — hiện đã cháy hàng toàn bộ đợt Drop 04.',
+          image:
+            'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80',
+          fallbackGradient: 'linear-gradient(135deg, #291414 0%, #141414 100%)',
+        },
+      ];
+
+      const CATEGORIES = ['Tất cả', 'Áo Hoodie/Jacket', 'Áo Thun', 'Quần', 'Phụ Kiện'];
+      const FREE_SHIPPING_THRESHOLD = 1500000;
+      const SHIPPING_FEE = 35000;
+      const VALID_PROMO_CODE = 'PROMISE10';
+      const CART_STORAGE_KEY = 'promise_darkhype_cart_v2';
+
+      // ---------------------------------------------------------
+      // 2. APPLICATION STATE
+      // ---------------------------------------------------------
+      let state = {
+        category: 'Tất cả',
+        sort: 'featured',
+        search: '',
+        cart: loadCartFromStorage(),
+        promoApplied: false,
+        quickViewProduct: null,
+        quickViewSize: 'M',
+        quickViewQty: 1,
+      };
+
+      // ---------------------------------------------------------
+      // 3. UTILITIES
+      // ---------------------------------------------------------
+      function formatVND(amount) {
+        return new Intl.NumberFormat('vi-VN').format(amount) + '₫';
+      }
+
+      function loadCartFromStorage() {
+        try {
+          const raw = localStorage.getItem(CART_STORAGE_KEY);
+          if (!raw) return [];
+          const parsed = JSON.parse(raw);
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (err) {
+          return [];
+        }
+      }
+
+      function saveCartToStorage() {
+        try {
+          localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(state.cart));
+        } catch (err) {
+          // Ignore storage quota errors
+        }
+      }
+
+      function showToast(message, type = 'info') {
+        const container = document.getElementById('toast-container');
+        const toast = document.createElement('div');
+        const borderStyle =
+          type === 'error'
+            ? 'border-burnt text-offwhite'
+            : 'border-crimson text-offwhite';
+        const dotStyle = type === 'error' ? 'bg-burnt' : 'bg-crimson';
+
+        toast.className = `toast-enter pointer-events-auto flex items-center gap-3 px-4 py-3 bg-surface border ${borderStyle} rounded shadow-2xl font-mono text-xs max-w-xs`;
+        toast.innerHTML = `
+          <span class="w-2 h-2 rounded-full ${dotStyle} shrink-0"></span>
+          <span>${message}</span>
+        `;
+        container.appendChild(toast);
+
+        setTimeout(() => {
+          toast.style.opacity = '0';
+          toast.style.transform = 'translateY(8px)';
+          toast.style.transition = 'all 0.2s ease';
+          setTimeout(() => toast.remove(), 220);
+        }, 2800);
+      }
+
+      function getBadgeStyle(badge) {
+        if (badge === 'SOLD OUT') return 'bg-matte/90 text-muted border border-muted/40';
+        if (badge === 'LIMITED') return 'bg-burnt text-offwhite';
+        return 'bg-crimson text-offwhite';
+      }
+
+      // ---------------------------------------------------------
+      // 4. LIVE COUNTDOWN TIMER
+      // ---------------------------------------------------------
+      function startCountdown() {
+        const targetTime = Date.now() + ((4 * 24 + 12) * 3600 + 45 * 60) * 1000;
+
+        function updateTimer() {
+          const diff = Math.max(0, targetTime - Date.now());
+          const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+          const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+          const mins = Math.floor((diff / (1000 * 60)) % 60);
+          const secs = Math.floor((diff / 1000) % 60);
+
+          document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+          document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+          document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+          document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+        }
+
+        updateTimer();
+        setInterval(updateTimer, 1000);
+      }
+
+      // ---------------------------------------------------------
+      // 5. RENDER CATEGORY PILLS & PRODUCT GRID
+      // ---------------------------------------------------------
+      function renderCategoryPills() {
+        const container = document.getElementById('category-filters');
+        container.innerHTML = CATEGORIES.map((cat) => {
+          const active = state.category === cat;
+          return `
+            <button
+              type="button"
+              data-category="${cat}"
+              class="category-pill shrink-0 px-4 py-2 rounded font-mono text-xs uppercase tracking-wider border transition-all ${
+                active
+                  ? 'bg-crimson text-offwhite border-crimson font-bold'
+                  : 'bg-surface text-muted hairline hover:border-offwhite hover:text-offwhite'
+              }"
+            >
+              ${cat}
+            </button>
+          `;
+        }).join('');
+
+        container.querySelectorAll('.category-pill').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.category = btn.dataset.category;
+            renderCategoryPills();
+            renderProducts();
+          });
+        });
+      }
+
+      function getFilteredProducts() {
+        let list = [...PRODUCTS];
+
+        if (state.category !== 'Tất cả') {
+          list = list.filter((p) => p.category === state.category);
+        }
+
+        if (state.search.trim() !== '') {
+          const q = state.search.trim().toLowerCase();
+          list = list.filter(
+            (p) =>
+              p.name.toLowerCase().includes(q) ||
+              p.category.toLowerCase().includes(q) ||
+              p.sku.toLowerCase().includes(q) ||
+              p.gsm.toLowerCase().includes(q) ||
+              p.fabric.toLowerCase().includes(q)
+          );
+        }
+
+        if (state.sort === 'price-asc') {
+          list.sort((a, b) => a.price - b.price);
+        } else if (state.sort === 'price-desc') {
+          list.sort((a, b) => b.price - a.price);
+        }
+
+        return list;
+      }
+
+      function renderProducts() {
+        const grid = document.getElementById('product-grid');
+        const emptyEl = document.getElementById('empty-catalog');
+        const countEl = document.getElementById('product-count');
+        const activeSearchTag = document.getElementById('active-search-tag');
+        const activeSearchText = document.getElementById('active-search-text');
+
+        if (state.search.trim()) {
+          activeSearchTag.classList.remove('hidden');
+          activeSearchTag.classList.add('flex');
+          activeSearchText.textContent = state.search.trim();
+        } else {
+          activeSearchTag.classList.add('hidden');
+          activeSearchTag.classList.remove('flex');
+        }
+
+        const filtered = getFilteredProducts();
+        countEl.textContent = filtered.length;
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '';
+          emptyEl.classList.remove('hidden');
+          lucide.createIcons();
+          return;
+        }
+
+        emptyEl.classList.add('hidden');
+
+        grid.innerHTML = filtered
+          .map((product) => {
+            const badgeStyle = getBadgeStyle(product.badge);
+            const isSoldOut = product.soldOut;
+
+            return `
+              <article class="group bg-surface border hairline hover:border-muted/50 rounded-lg overflow-hidden flex flex-col transition-all duration-300">
+                <!-- Product Photo Container -->
+                <div
+                  class="relative aspect-[4/5] overflow-hidden"
+                  style="background: ${product.fallbackGradient};"
+                >
+                  <img
+                    src="${product.image}"
+                    onerror="this.style.display='none';"
+                    alt="${product.name}"
+                    loading="lazy"
+                    class="w-full h-full object-cover object-center ${
+                      isSoldOut ? 'grayscale opacity-50' : 'group-hover:scale-105'
+                    } transition-transform duration-500"
+                  />
+
+                  <!-- Status Badge (NEW / LIMITED / SOLD OUT) -->
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded font-mono text-[10px] font-bold tracking-widest uppercase ${badgeStyle}">
+                    ${product.badge}
+                  </span>
+
+                  <!-- Quick View Button -->
+                  <button
+                    type="button"
+                    data-quickview="${product.id}"
+                    class="quickview-trigger absolute top-3 right-3 p-2 bg-matte/85 hover:bg-crimson text-offwhite border hairline rounded transition-colors"
+                    aria-label="Xem nhanh ${product.name}"
+                    title="Xem nhanh"
+                  >
+                    <i data-lucide="eye" class="w-4 h-4"></i>
+                  </button>
+
+                  <!-- Hover Quick-Add Size Overlay -->
+                  ${
+                    isSoldOut
+                      ? `
+                    <div class="absolute inset-x-0 bottom-0 p-3 bg-matte/90 border-t hairline text-center">
+                      <span class="font-mono text-[11px] uppercase tracking-widest text-muted font-bold">HẾT HÀNG — KHÔNG RESTOCK</span>
+                    </div>
+                  `
+                      : `
+                    <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-matte via-matte/95 to-transparent translate-y-full group-hover:translate-y-0 focus-within:translate-y-0 transition-transform duration-300">
+                      <div class="font-mono text-[10px] uppercase tracking-widest text-muted text-center mb-2">
+                        + THÊM NHANH SIZE
+                      </div>
+                      <div class="grid grid-cols-4 gap-1.5">
+                        ${product.sizes
+                          .map(
+                            (sz) => `
+                          <button
+                            type="button"
+                            data-quickadd-id="${product.id}"
+                            data-quickadd-size="${sz}"
+                            class="quickadd-btn py-2 bg-surface hover:bg-crimson text-offwhite border hairline hover:border-crimson rounded font-mono text-xs font-bold transition-colors"
+                          >
+                            ${sz}
+                          </button>
+                        `
+                          )
+                          .join('')}
+                      </div>
+                    </div>
+                  `
+                  }
+                </div>
+
+                <!-- Product Meta & Info -->
+                <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+                  <div>
+                    <div class="flex items-center justify-between font-mono text-[11px] text-muted mb-1.5">
+                      <span>${product.sku}</span>
+                      <span class="text-crimson font-semibold">${product.gsm}</span>
+                    </div>
+                    <h3
+                      data-quickview="${product.id}"
+                      class="quickview-trigger cursor-pointer font-sans font-semibold text-sm sm:text-base text-offwhite group-hover:text-crimson transition-colors line-clamp-2"
+                    >
+                      ${product.name}
+                    </h3>
+                  </div>
+
+                  <div class="pt-2 border-t hairline flex items-center justify-between">
+                    <span class="font-mono font-bold text-base ${isSoldOut ? 'text-muted line-through' : 'text-offwhite'}">
+                      ${formatVND(product.price)}
+                    </span>
+                    <button
+                      type="button"
+                      data-quickview="${product.id}"
+                      class="quickview-trigger font-mono text-[11px] uppercase text-muted hover:text-crimson transition-colors"
+                    >
+                      CHI TIẾT →
+                    </button>
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join('');
+
+        // Bind Quick View triggers
+        grid.querySelectorAll('.quickview-trigger').forEach((el) => {
+          el.addEventListener('click', () => openQuickView(el.dataset.quickview));
+        });
+
+        // Bind Quick Add Size buttons
+        grid.querySelectorAll('.quickadd-btn').forEach((btn) => {
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const prod = PRODUCTS.find((p) => p.id === btn.dataset.quickaddId);
+            if (prod && !prod.soldOut) {
+              addToCart(prod, btn.dataset.quickaddSize, 1);
+            }
+          });
+        });
+
+        lucide.createIcons();
+      }
+
+      // ---------------------------------------------------------
+      // 6. QUICK VIEW MODAL & TABS
+      // ---------------------------------------------------------
+      function switchQuickViewTab(tab) {
+        const detailsTab = document.getElementById('qv-tab-details');
+        const sizeTab = document.getElementById('qv-tab-size');
+        const detailsPanel = document.getElementById('qv-panel-details');
+        const sizePanel = document.getElementById('qv-panel-size');
+
+        if (tab === 'size') {
+          sizeTab.className = 'px-4 py-2.5 border-b-2 border-crimson text-offwhite font-bold transition-colors';
+          detailsTab.className = 'px-4 py-2.5 border-b-2 border-transparent text-muted hover:text-offwhite transition-colors';
+          detailsPanel.classList.add('hidden');
+          sizePanel.classList.remove('hidden');
+        } else {
+          detailsTab.className = 'px-4 py-2.5 border-b-2 border-crimson text-offwhite font-bold transition-colors';
+          sizeTab.className = 'px-4 py-2.5 border-b-2 border-transparent text-muted hover:text-offwhite transition-colors';
+          sizePanel.classList.add('hidden');
+          detailsPanel.classList.remove('hidden');
+        }
+      }
+
+      function openQuickView(productId) {
+        const product = PRODUCTS.find((p) => p.id === productId);
+        if (!product) return;
+
+        state.quickViewProduct = product;
+        state.quickViewSize = product.sizes.includes('M') ? 'M' : product.sizes[0];
+        state.quickViewQty = 1;
+
+        const imgEl = document.getElementById('qv-img');
+        imgEl.style.display = 'block';
+        imgEl.src = product.image;
+        imgEl.alt = product.name;
+        imgEl.onerror = function () {
+          this.style.display = 'none';
+        };
+
+        const badgeEl = document.getElementById('qv-badge');
+        badgeEl.textContent = product.badge;
+        badgeEl.className = `absolute top-4 left-4 px-2.5 py-1 font-mono text-[11px] font-bold uppercase rounded ${getBadgeStyle(product.badge)}`;
+
+        document.getElementById('qv-sku').textContent = `SKU: ${product.sku} // ${product.gsm}`;
+        document.getElementById('qv-category').textContent = product.category;
+        document.getElementById('qv-name').textContent = product.name;
+        document.getElementById('qv-price').textContent = formatVND(product.price);
+        document.getElementById('qv-desc').textContent = product.description;
+        document.getElementById('qv-fabric').textContent = product.fabric;
+        document.getElementById('qv-fit').textContent = product.fit;
+        document.getElementById('qv-qty-value').textContent = state.quickViewQty;
+
+        const addBtn = document.getElementById('qv-add-btn');
+        if (product.soldOut) {
+          addBtn.disabled = true;
+          addBtn.textContent = 'ĐÃ HẾT HÀNG (SOLD OUT)';
+        } else {
+          addBtn.disabled = false;
+          addBtn.textContent = 'THÊM VÀO GIỎ HÀNG';
+        }
+
+        switchQuickViewTab('details');
+        renderQuickViewSizes();
+
+        const modal = document.getElementById('quickview-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+        lucide.createIcons();
+      }
+
+      function renderQuickViewSizes() {
+        const container = document.getElementById('qv-size-buttons');
+        document.getElementById('qv-selected-size').textContent = state.quickViewSize;
+        container.innerHTML = state.quickViewProduct.sizes
+          .map((sz) => {
+            const active = sz === state.quickViewSize;
+            return `
+              <button
+                type="button"
+                data-qv-size="${sz}"
+                class="qv-size-btn py-2.5 rounded font-mono text-xs font-bold border transition-all ${
+                  active
+                    ? 'bg-crimson text-offwhite border-crimson'
+                    : 'bg-matte text-offwhite hairline hover:border-offwhite'
+                }"
+              >
+                ${sz}
+              </button>
+            `;
+          })
+          .join('');
+
+        container.querySelectorAll('.qv-size-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.quickViewSize = btn.dataset.qvSize;
+            renderQuickViewSizes();
+          });
+        });
+      }
+
+      function closeQuickView() {
+        const modal = document.getElementById('quickview-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      // ---------------------------------------------------------
+      // 7. CART LOGIC & SLIDE-OVER DRAWER
+      // ---------------------------------------------------------
+      function addToCart(product, size, qty = 1) {
+        if (product.soldOut) {
+          showToast('Sản phẩm này đã hết hàng', 'error');
+          return;
+        }
+
+        const existingIndex = state.cart.findIndex(
+          (item) => item.id === product.id && item.size === size
+        );
+
+        if (existingIndex > -1) {
+          state.cart[existingIndex].qty += qty;
+        } else {
+          state.cart.push({
+            id: product.id,
+            name: product.name,
+            price: product.price,
+            image: product.image,
+            fallbackGradient: product.fallbackGradient,
+            size,
+            qty,
+          });
+        }
+
+        saveCartToStorage();
+        renderCart();
+        showToast(`Đã thêm ${product.name} (Size ${size}) vào giỏ hàng`);
+      }
+
+      function updateCartQty(index, delta) {
+        if (!state.cart[index]) return;
+        state.cart[index].qty += delta;
+        if (state.cart[index].qty <= 0) {
+          state.cart.splice(index, 1);
+        }
+        saveCartToStorage();
+        renderCart();
+      }
+
+      function removeCartItem(index) {
+        state.cart.splice(index, 1);
+        saveCartToStorage();
+        renderCart();
+      }
+
+      function calculateTotals() {
+        const subtotal = state.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+        const discount = state.promoApplied ? Math.round(subtotal * 0.1) : 0;
+        const afterDiscount = subtotal - discount;
+        const freeShipping = subtotal >= FREE_SHIPPING_THRESHOLD || subtotal === 0;
+        const shipping = freeShipping ? 0 : SHIPPING_FEE;
+        const total = afterDiscount + shipping;
+
+        return { subtotal, discount, shipping, freeShipping, total };
+      }
+
+      function renderCart() {
+        const totalCount = state.cart.reduce((sum, item) => sum + item.qty, 0);
+        document.getElementById('header-cart-badge').textContent = totalCount;
+        document.getElementById('drawer-cart-count').textContent = totalCount;
+
+        const container = document.getElementById('cart-items-container');
+        const checkoutBtn = document.getElementById('open-checkout-btn');
+        const { subtotal, discount, shipping, freeShipping, total } = calculateTotals();
+
+        // Free Shipping Progress Bar
+        const progressPercent = Math.min(100, Math.round((subtotal / FREE_SHIPPING_THRESHOLD) * 100));
+        document.getElementById('shipping-progress-bar').style.width = `${progressPercent}%`;
+        document.getElementById('shipping-percent').textContent = `${progressPercent}%`;
+
+        const shippingTextEl = document.getElementById('shipping-status-text');
+        if (subtotal >= FREE_SHIPPING_THRESHOLD) {
+          shippingTextEl.innerHTML = `<span class="text-crimson font-bold">ĐÃ MỞ KHÓA MIỄN PHÍ VẬN CHUYỂN!</span>`;
+        } else {
+          const remaining = FREE_SHIPPING_THRESHOLD - subtotal;
+          shippingTextEl.textContent = `Mua thêm ${formatVND(remaining)} để được MIỄN PHÍ SHIP`;
+        }
+
+        if (state.cart.length === 0) {
+          container.innerHTML = `
+            <div class="h-full flex flex-col items-center justify-center text-center py-14">
+              <i data-lucide="shopping-bag" class="w-10 h-10 text-muted/40 mb-3"></i>
+              <p class="font-display font-bold text-lg uppercase mb-1">Giỏ hàng đang trống</p>
+              <p class="text-muted text-xs font-mono">Chọn ngay item từ DROP 04 để bắt đầu.</p>
+            </div>
+          `;
+          checkoutBtn.disabled = true;
+        } else {
+          checkoutBtn.disabled = false;
+          container.innerHTML = state.cart
+            .map(
+              (item, idx) => `
+              <div class="flex gap-3.5 p-3 bg-matte border hairline rounded-lg">
+                <div class="w-20 h-24 rounded border hairline overflow-hidden shrink-0" style="background: ${item.fallbackGradient || '#1A1A1A'};">
+                  <img
+                    src="${item.image}"
+                    onerror="this.style.display='none';"
+                    alt="${item.name}"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="flex-1 min-w-0 flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-start justify-between gap-2">
+                      <h4 class="font-sans font-semibold text-sm text-offwhite leading-snug line-clamp-2">${item.name}</h4>
+                      <button
+                        type="button"
+                        data-remove-idx="${idx}"
+                        class="cart-remove-btn text-muted hover:text-crimson p-0.5 shrink-0"
+                        aria-label="Xóa sản phẩm"
+                      >
+                        <i data-lucide="trash-2" class="w-4 h-4"></i>
+                      </button>
+                    </div>
+                    <div class="font-mono text-[11px] text-muted mt-1">SIZE: <span class="text-offwhite">${item.size}</span></div>
+                  </div>
+
+                  <div class="flex items-center justify-between pt-2">
+                    <span class="font-mono text-sm font-bold text-crimson">${formatVND(item.price * item.qty)}</span>
+                    <div class="flex items-center bg-surface border hairline rounded">
+                      <button type="button" data-qty-idx="${idx}" data-delta="-1" class="cart-qty-btn px-2 py-1 hover:text-crimson" aria-label="Giảm">
+                        <i data-lucide="minus" class="w-3 h-3"></i>
+                      </button>
+                      <span class="w-6 text-center font-mono text-xs font-bold">${item.qty}</span>
+                      <button type="button" data-qty-idx="${idx}" data-delta="1" class="cart-qty-btn px-2 py-1 hover:text-crimson" aria-label="Tăng">
+                        <i data-lucide="plus" class="w-3 h-3"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            `
+            )
+            .join('');
+
+          container.querySelectorAll('.cart-qty-btn').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              updateCartQty(Number(btn.dataset.qtyIdx), Number(btn.dataset.delta));
+            });
+          });
+
+          container.querySelectorAll('.cart-remove-btn').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              removeCartItem(Number(btn.dataset.removeIdx));
+            });
+          });
+        }
+
+        // Totals display
+        document.getElementById('cart-subtotal').textContent = formatVND(subtotal);
+        const discountRow = document.getElementById('cart-discount-row');
+        if (state.promoApplied && subtotal > 0) {
+          discountRow.classList.remove('hidden');
+          discountRow.classList.add('flex');
+          document.getElementById('cart-discount').textContent = `-${formatVND(discount)}`;
+        } else {
+          discountRow.classList.add('hidden');
+          discountRow.classList.remove('flex');
+        }
+
+        document.getElementById('cart-shipping').textContent =
+          subtotal === 0 ? '0₫' : freeShipping ? 'MIỄN PHÍ' : formatVND(shipping);
+        document.getElementById('cart-total').textContent = formatVND(total);
+
+        lucide.createIcons();
+      }
+
+      function openCartDrawer() {
+        document.getElementById('cart-drawer').classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeCartDrawer() {
+        document.getElementById('cart-drawer').classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      // ---------------------------------------------------------
+      // 8. CHECKOUT MODAL & SIZE GUIDE MODAL
+      // ---------------------------------------------------------
+      function openCheckoutModal() {
+        if (state.cart.length === 0) return;
+        closeCartDrawer();
+
+        document.getElementById('checkout-form-view').classList.remove('hidden');
+        document.getElementById('checkout-success-view').classList.add('hidden');
+        document.getElementById('co-error-msg').classList.add('hidden');
+
+        const { total } = calculateTotals();
+        document.getElementById('co-grand-total').textContent = formatVND(total);
+        document.getElementById('co-items-summary').innerHTML = state.cart
+          .map(
+            (item) => `
+            <div class="flex justify-between gap-2 text-muted">
+              <span class="truncate">${item.qty}x ${item.name} (${item.size})</span>
+              <span class="font-mono text-offwhite shrink-0">${formatVND(item.price * item.qty)}</span>
+            </div>
+          `
+          )
+          .join('');
+
+        const modal = document.getElementById('checkout-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+        lucide.createIcons();
+      }
+
+      function closeCheckoutModal() {
+        const modal = document.getElementById('checkout-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      function openSizeGuideModal() {
+        const modal = document.getElementById('sizeguide-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+        lucide.createIcons();
+      }
+
+      function closeSizeGuideModal() {
+        const modal = document.getElementById('sizeguide-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      // ---------------------------------------------------------
+      // 9. EVENT LISTENERS & INITIALIZATION
+      // ---------------------------------------------------------
+      function bindEvents() {
+        // Mobile Drawer
+        const mobileOverlay = document.getElementById('mobile-drawer-overlay');
+        const closeMobileMenu = () => {
+          mobileOverlay.classList.add('hidden');
+          document.body.style.overflow = '';
+        };
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+          mobileOverlay.classList.remove('hidden');
+          document.body.style.overflow = 'hidden';
+        });
+        document.getElementById('mobile-menu-close').addEventListener('click', closeMobileMenu);
+        document.getElementById('mobile-drawer-backdrop').addEventListener('click', closeMobileMenu);
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', closeMobileMenu);
+        });
+
+        // Standalone Size Guide triggers
+        document.getElementById('nav-sizeguide-btn').addEventListener('click', openSizeGuideModal);
+        document.getElementById('footer-sizeguide-btn').addEventListener('click', openSizeGuideModal);
+        document.getElementById('mobile-sizeguide-btn').addEventListener('click', () => {
+          closeMobileMenu();
+          openSizeGuideModal();
+        });
+        document.getElementById('sizeguide-close').addEventListener('click', closeSizeGuideModal);
+        document.getElementById('sizeguide-backdrop').addEventListener('click', closeSizeGuideModal);
+
+        // Live Search
+        const searchPanel = document.getElementById('search-bar-panel');
+        const searchInput = document.getElementById('live-search-input');
+        const clearSearchBtn = document.getElementById('clear-search-btn');
+
+        document.getElementById('search-toggle-btn').addEventListener('click', () => {
+          searchPanel.classList.toggle('hidden');
+          if (!searchPanel.classList.contains('hidden')) {
+            searchInput.focus();
+          }
+        });
+        document.getElementById('close-search-btn').addEventListener('click', () => {
+          searchPanel.classList.add('hidden');
+        });
+        searchInput.addEventListener('input', (e) => {
+          state.search = e.target.value;
+          clearSearchBtn.classList.toggle('hidden', state.search.length === 0);
+          renderProducts();
+        });
+
+        const clearSearch = () => {
+          state.search = '';
+          searchInput.value = '';
+          clearSearchBtn.classList.add('hidden');
+          renderProducts();
+        };
+        clearSearchBtn.addEventListener('click', clearSearch);
+        document.getElementById('reset-search-pill').addEventListener('click', clearSearch);
+
+        // Sort Select
+        document.getElementById('sort-select').addEventListener('change', (e) => {
+          state.sort = e.target.value;
+          renderProducts();
+        });
+
+        // Reset All Filters
+        document.getElementById('reset-all-filters').addEventListener('click', () => {
+          state.category = 'Tất cả';
+          state.sort = 'featured';
+          state.search = '';
+          searchInput.value = '';
+          document.getElementById('sort-select').value = 'featured';
+          clearSearchBtn.classList.add('hidden');
+          renderCategoryPills();
+          renderProducts();
+        });
+
+        // Quick View Controls
+        document.getElementById('quickview-close').addEventListener('click', closeQuickView);
+        document.getElementById('quickview-backdrop').addEventListener('click', closeQuickView);
+        document.getElementById('qv-tab-details').addEventListener('click', () => switchQuickViewTab('details'));
+        document.getElementById('qv-tab-size').addEventListener('click', () => switchQuickViewTab('size'));
+
+        document.getElementById('qv-qty-minus').addEventListener('click', () => {
+          if (state.quickViewQty > 1) {
+            state.quickViewQty--;
+            document.getElementById('qv-qty-value').textContent = state.quickViewQty;
+          }
+        });
+        document.getElementById('qv-qty-plus').addEventListener('click', () => {
+          if (state.quickViewQty < 20) {
+            state.quickViewQty++;
+            document.getElementById('qv-qty-value').textContent = state.quickViewQty;
+          }
+        });
+        document.getElementById('qv-add-btn').addEventListener('click', () => {
+          if (state.quickViewProduct && !state.quickViewProduct.soldOut) {
+            addToCart(state.quickViewProduct, state.quickViewSize, state.quickViewQty);
+            closeQuickView();
+          }
+        });
+
+        // Cart Drawer Controls
+        document.getElementById('cart-open-btn').addEventListener('click', openCartDrawer);
+        document.getElementById('cart-close-btn').addEventListener('click', closeCartDrawer);
+        document.getElementById('cart-backdrop').addEventListener('click', closeCartDrawer);
+
+        // Promo Code Form
+        document.getElementById('promo-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const code = document.getElementById('promo-input').value.trim().toUpperCase();
+          const feedback = document.getElementById('promo-feedback');
+          feedback.classList.remove('hidden');
+
+          if (code === VALID_PROMO_CODE) {
+            state.promoApplied = true;
+            feedback.className = 'mt-1.5 font-mono text-[11px] flex items-center justify-between text-burnt';
+            feedback.innerHTML = `
+              <span>✓ Đã áp dụng mã PROMISE10 (-10%)</span>
+              <button type="button" id="remove-promo-btn" class="text-muted hover:text-offwhite underline">Gỡ</button>
+            `;
+            document.getElementById('remove-promo-btn').addEventListener('click', () => {
+              state.promoApplied = false;
+              document.getElementById('promo-input').value = '';
+              feedback.classList.add('hidden');
+              renderCart();
+            });
+            renderCart();
+            showToast('Áp dụng mã giảm giá 10% thành công');
+          } else {
+            feedback.className = 'mt-1.5 font-mono text-[11px] text-crimson';
+            feedback.textContent = '✗ Mã không hợp lệ. Thử dùng: PROMISE10';
+          }
+        });
+
+        // Checkout Controls
+        document.getElementById('open-checkout-btn').addEventListener('click', openCheckoutModal);
+        document.getElementById('checkout-close-btn').addEventListener('click', closeCheckoutModal);
+        document.getElementById('checkout-backdrop').addEventListener('click', closeCheckoutModal);
+        document.getElementById('finish-order-btn').addEventListener('click', closeCheckoutModal);
+
+        // Checkout Submission
+        document.getElementById('checkout-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('co-name').value.trim();
+          const phone = document.getElementById('co-phone').value.trim();
+          const address = document.getElementById('co-address').value.trim();
+          const payment = document.querySelector('input[name="payment"]:checked').value;
+          const errorEl = document.getElementById('co-error-msg');
+
+          if (!name || !phone || !address) {
+            errorEl.textContent = 'Vui lòng điền đầy đủ Họ tên, Số điện thoại và Địa chỉ nhận hàng.';
+            errorEl.classList.remove('hidden');
+            return;
+          }
+
+          if (!/^[0-9+\s]{9,13}$/.test(phone)) {
+            errorEl.textContent = 'Số điện thoại không đúng định dạng (cần 9–13 chữ số).';
+            errorEl.classList.remove('hidden');
+            return;
+          }
+
+          errorEl.classList.add('hidden');
+
+          const orderId = 'PRM-' + Math.floor(10000 + Math.random() * 90000);
+          const { total } = calculateTotals();
+
+          document.getElementById('confirm-order-id').textContent = orderId;
+          document.getElementById('confirm-details').innerHTML = `
+            <div><span class="text-offwhite">KHÁCH HÀNG:</span> ${name} — ${phone}</div>
+            <div><span class="text-offwhite">GIAO ĐẾN:</span> ${address}</div>
+            <div><span class="text-offwhite">THANH TOÁN:</span> ${payment}</div>
+            <div><span class="text-offwhite">TỔNG TIỀN:</span> <span class="text-crimson font-bold">${formatVND(total)}</span></div>
+          `;
+
+          state.cart = [];
+          state.promoApplied = false;
+          saveCartToStorage();
+          renderCart();
+          document.getElementById('checkout-form').reset();
+
+          document.getElementById('checkout-form-view').classList.add('hidden');
+          document.getElementById('checkout-success-view').classList.remove('hidden');
+          lucide.createIcons();
+        });
+
+        // Copy Order ID (iframe-safe)
+        document.getElementById('copy-order-id-btn').addEventListener('click', () => {
+          const orderId = document.getElementById('confirm-order-id').textContent;
+          const tempInput = document.createElement('input');
+          tempInput.value = orderId;
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          try {
+            document.execCommand('copy');
+            showToast(`Đã sao chép mã đơn ${orderId}`);
+          } catch (err) {
+            showToast('Không thể sao chép tự động', 'error');
+          }
+          document.body.removeChild(tempInput);
+        });
+
+        // Newsletter Signup with Toast Notification
+        document.getElementById('newsletter-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const emailInput = document.getElementById('newsletter-email');
+          const email = emailInput.value.trim();
+
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            showToast('Email không hợp lệ. Vui lòng kiểm tra lại.', 'error');
+            return;
+          }
+
+          emailInput.value = '';
+          showToast(`Đăng ký Drop Access thành công cho ${email}`);
+        });
+
+        // ESC closes all modals/drawers
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            closeQuickView();
+            closeCartDrawer();
+            closeCheckoutModal();
+            closeSizeGuideModal();
+            closeMobileMenu();
+          }
+        });
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        renderCategoryPills();
+        renderProducts();
+        renderCart();
+        startCountdown();
+        bindEvents();
+        lucide.createIcons();
+      });
+    })();
+  </script>
+</body>
+</html>
